@@ -4,3 +4,46 @@ body {
     background: #F5F8F7;
     color: #10201F;
 }
+
+header {
+    background-color: white;
+}
+
+.sisalto {
+    margin: 0 auto;
+    max-width: 1000px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 24px;
+}
+
+.logo {
+    display: flex;
+    font-weight: 600;
+    font-size: 18px;
+    gap: 10px;
+    align-items: center;
+    color: #10201F;
+    text-decoration: none;
+}
+
+.logo-piste {
+    background-color: #E3A33B;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+nav a {
+    color: #10201F;
+    font-size: 14px;
+    text-decoration: none;
+    font-weight: 500;
+}
