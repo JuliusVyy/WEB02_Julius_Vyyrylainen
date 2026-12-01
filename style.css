@@ -9,7 +9,7 @@ header {
     background-color: white;
 }
 
-.sisalto {
+.header-sisalto {
     margin: 0 auto;
     max-width: 1000px;
     display: flex;
@@ -46,4 +46,44 @@ nav a {
     font-size: 14px;
     text-decoration: none;
     font-weight: 500;
+}
+
+.hero-kuva {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+    display: block;
+}
+
+.otsikko-osio {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 64px;
+    align-items: center;
+}
+
+h1 {
+    font-size: 44px;
+    font-weight: 700;
+    text-align: center;
+    margin: 0;
+}
+
+.ingressi {
+    max-width: 640px;
+    color: #3F5755;
+    font-size: 18px;
+    text-align: center;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.nappi {
+    background-color: #E3A33B;
+    color: #10201F;
+    padding: 14px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
 }
