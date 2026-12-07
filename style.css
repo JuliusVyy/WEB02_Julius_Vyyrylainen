@@ -129,3 +129,56 @@ h2 {
     line-height: 1.6;
     margin-top: 20px;
 }
+
+.toiminta {
+    padding: 80px 24px;
+}
+
+.sisalto {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.toiminta-otsikko {
+    text-align: center;
+}
+
+.pieni-otsikko {
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    color: #2a6f69;
+    margin: 0;
+}
+
+.kortit {
+    display: flex;
+    gap: 25px;
+}
+
+.kortti {
+    padding: 25px;
+    background-color: #DDEBEA;
+    border-radius: 15px;
+    flex: 1;
+}
+
+.kortti-viiva {
+    display: block;
+    background-color: #E3A33B;
+    width: 34px;
+    height: 4px;
+}
+
+h3 {
+    color: #10201F;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.kortti p {
+    color: #3F5755;
+    line-height:  1.6;
+}
+
