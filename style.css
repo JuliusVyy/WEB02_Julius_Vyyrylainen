@@ -15,7 +15,7 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 24px 24px;
+    padding: 24px;
 }
 
 .logo {
@@ -86,4 +86,46 @@ h1 {
     border-radius: 8px;
     text-decoration: none;
     font-weight: 600;
+}
+
+.esittely {
+    padding: 80px 24px;
+}
+
+.esittely-sisalto {
+    display: flex;
+    gap: 60px;
+    align-items: center;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.esittely-sisalto img {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+    border-radius: 15px;
+}
+
+.esittely-teksti {
+    flex: 1;
+}
+
+.esittely-teksti .esittely-otsikko {
+    font-weight: 600;
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    color: #2a6f69;
+    margin: 0;
+}
+
+h2 {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.esittely-teksti p {
+    color: #3F5755;
+    line-height: 1.6;
+    margin-top: 20px;
 }
