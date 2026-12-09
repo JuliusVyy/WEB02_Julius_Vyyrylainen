@@ -263,3 +263,101 @@ figcaption {
 .lahteet a:hover {
     color: #ffffff;
 }
+
+@media (max-width: 900px) {
+
+    .kortit {
+        flex-direction: column;
+    }
+
+    .galleria-kortti {
+        width: calc((100% - 20px) / 2);
+    }
+
+    .esittely-sisalto {
+        gap: 32px;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .header-sisalto {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    nav {
+        gap: 20px;
+    }
+
+    .hero-kuva {
+        height: 256px;
+    }
+
+    .otsikko-osio {
+        padding: 35px 25px;
+    }
+
+    h1 {
+        font-size: 34px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    .ingressi {
+        font-size: 16px;
+    }
+
+    .nappi {
+        align-self: stretch;
+        text-align: center;
+    }
+
+    .esittely {
+        padding: 35px 25px;
+    }
+
+    .esittely-sisalto {
+        flex-direction: column;
+    }
+
+    .toiminta {
+        padding: 35px 25px;
+    }
+
+    .toiminta-otsikko {
+        text-align: left;
+    }
+
+    .kortit {
+        flex-direction: column;
+        width: auto;
+    }
+
+    .galleria {
+        padding: 35px 25px;
+    }
+
+    .galleria-otsikko {
+        text-align: left;
+    }
+
+    .galleria-otsikko .ingressi {
+        text-align: left;
+    }
+
+    .galleria-kortti {
+        width: 100%;
+    }
+
+    .lahteet li {
+        font-size: 14px;
+    }
+}
