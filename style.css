@@ -221,3 +221,45 @@ figcaption {
     color: #3F5755;
     font-size: 14px;
 }
+
+.lahteet {
+    background-color: #14403D;
+    color: #E6F0EF;
+    padding: 60px 24px;
+}
+
+.logo-footer {
+    display: flex;
+    font-weight: 600;
+    font-size: 18px;
+    gap: 10px;
+    align-items: center;
+    color: #E6F0EF;
+    text-decoration: none;
+}
+
+.footer-lahteet h2 {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0 0 16px;
+}
+
+.footer-lahteet ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.lahteet li {
+    margin-bottom: 12px;
+}
+
+.lahteet a {
+    color: #E3A33B;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.lahteet a:hover {
+    color: #ffffff;
+}
